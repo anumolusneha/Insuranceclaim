@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\Sneha\Downloads\Telegram Desktop\claim-service-1"/>
+			<item value="C:\Users\Sneha\Downloads\SOA - PROJECT-BACKEND\SOA - PROJECT\customer-service-1"/>
+			<item value="C:\Users\Sneha\Downloads\SOA - PROJECT-BACKEND\SOA - PROJECT\customer-service"/>
+			<item value="C:\Users\Sneha\Downloads\SOA - PROJECT-BACKEND\SOA - PROJECT"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>
